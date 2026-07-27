@@ -1,16 +1,45 @@
-## Hi there 👋
+# 🏠 Hi, welcome ！
 
-<!--
-**Wanna-happy/Wanna-happy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👋 Who am I
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+你好！我是 Wanna-happy，一个**社会保障专业**出身、正在全力转向 **AI 领域**的**boy**。
+
+<!-- 
+↓↓↓ 在这里放一张"共同富裕"或"禾下乘凉梦"相关的图片 ↓↓↓
+
 -->
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800" alt="共同富裕·禾下乘凉梦" width="100%" />
+
+- 🎓 **专业背景**：社会保障（Social Security）
+- 🎯 **目标岗位**：AI 产品经理（AI Product Manager）
+- 💡 **我的优势**：社科背景让我更懂"人"——懂用户需求、懂社会痛点、懂人文关怀。AI 不只是技术，更是服务人的工具。
+
+---
+
+## 🌾 为什么是"共同富裕"和"禾下乘凉梦"？
+
+> *“我毕生的追求就是让所有人远离饥饿。”——袁隆平*
+
+袁老的“禾下乘凉梦”和“共同富裕”的愿景，本质都是**让更多人过上好日子**。这和我的初心一样：从社会保障转向 AI，不是为了追风口，而是想用更高效的技术手段，去解决更广泛的社会问题，守护更多人的幸福。
+
+---
+
+## 🤝 我想链接的人
+
+- 正在做 AI 产品的 PM 前辈，想听听你的经验
+- 同样在转型期的伙伴，一起交流成长
+- 正在招 AI 产品经理的 HR 或业务负责人
+- 🌐 个人网站：你的作品集链接
+
+---
+
+## ⚡ Fun Fact
+
+从"社会保障"到"人工智能"，表面是两个世界，但内核都是**守护人**——前者保障人的基本生活，后者用技术让人生活得更好。这是我的初心，也是我转型的动力。❤️
+
+---
+
+*Thanks for visiting! 欢迎交流，期待链接。*
