@@ -10,8 +10,7 @@
 ↓↓↓ 在这里放一张"禾下乘凉梦"相关的图片 ↓↓↓
 
 -->
-
-<img width="2103" height="1227" alt="image" src="https://github.com/user-attachments/assets/f89b94ea-d1a9-45e3-a731-30d426f8e73c" />
+<img width="2163" height="1254" alt="image" src="https://github.com/user-attachments/assets/f779b513-82f2-4f80-8ac5-32c3e5600337" />
 
 - 🎓 **专业背景**：社会保障（Social Security）
 - 🎯 **目标岗位**：AI 产品经理（AI Product Manager）
